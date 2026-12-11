@@ -18,8 +18,8 @@ No Docker. Run the API against a local Postgres with Python 3.12+.
 | **Logical → physical mapping** | Maps logical paths to asset locations |
 | **Dataset grant / access request** | Governance for private datasets |
 
-Governance (private flag, request/accept, grants) is adapted from the FairDataHive
-access pattern, but uses a **grants table** instead of large `access_rights` arrays.
+Private datasets use a **request/accept** flow and a **grants table** so access
+scales to many users without stuffing large membership lists onto the dataset row.
 
 ## Prerequisites
 

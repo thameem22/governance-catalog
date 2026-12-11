@@ -15,8 +15,7 @@ if TYPE_CHECKING:
 class Dataset(Base):
     """Logical dataset registered under a data product or reference product.
 
-    Governance fields (is_private / visibility) follow the FairDataHive pattern:
-    private datasets require an explicit grant or accepted access request.
+    Private datasets require an explicit grant or an accepted access request.
     """
 
     __tablename__ = "dataset"

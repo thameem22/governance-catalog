@@ -9,11 +9,7 @@ from app.database import Base
 
 
 class DatasetGrant(Base):
-    """Explicit grant that a user may view/use a private dataset.
-
-    Prefer a grants table over stuffing large user lists onto the dataset row
-    (FairDataHive used access_rights arrays; this scales better for many users).
-    """
+    """Explicit grant that a user may view/use a private dataset."""
 
     __tablename__ = "dataset_grant"
     __table_args__ = (
@@ -33,7 +29,7 @@ class DatasetGrant(Base):
 
 
 class AccessRequest(Base):
-    """Request/accept workflow for private datasets (adapted from FairDataHive)."""
+    """Request/accept workflow for private datasets."""
 
     __tablename__ = "access_request"
 
